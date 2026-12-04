@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Insights | NEXORA Consulting</title>
+  <meta name="description" content="Read practical business management, financial consulting, and SME growth insights from NEXORA Consulting.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="NEXORA Consulting Home">
+        <span class="main-name">NEXORA.</span>
+        <span class="sub-name">CONSULTING</span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open Navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="approach.html">Our Approach</a></li>
+          <li><a href="insights.html" class="active">Insights</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-primary btn-sm">Book Consultation</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow">Insights &amp; Perspectives</span>
+      <h1>Practical management guides for SME founders and leaders.</h1>
+      <p>Actionable frameworks on financial control, operational structure, team management, and European business development.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid-3">
+        <!-- Article 1 -->
+        <article class="article-card">
+          <div class="article-img">
+            <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=800&q=80" alt="Financial planning documents on desk">
+          </div>
+          <div class="article-body">
+            <span class="article-meta">Financial Consulting &middot; 5 Min Read</span>
+            <h3>Building a 13-Week Cash Flow Forecast for Growing SMEs</h3>
+            <p>Why profitable businesses still run into liquidity pressure—and how a simple weekly cash model gives owners complete control over commitments.</p>
+            <a href="#" class="btn btn-outline btn-sm" data-article="cash-flow">Read Article</a>
+          </div>
+        </article>
+
+        <!-- Article 2 -->
+        <article class="article-card">
+          <div class="article-img">
+            <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="Leadership team meeting in bright office">
+          </div>
+          <div class="article-body">
+            <span class="article-meta">Business Management &middot; 6 Min Read</span>
+            <h3>Transitioning from Founder-Led Operations to Structured Management</h3>
+            <p>Practical steps to delegate daily operational approvals, assign single-point ownership, and establish a disciplined weekly leadership rhythm.</p>
+            <a href="#" class="btn btn-outline btn-sm" data-article="delegation">Read Article</a>
+          </div>
+        </article>
+
+        <!-- Article 3 -->
+        <article class="article-card">
+          <div class="article-img">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=80" alt="European business district architecture">
+          </div>
+          <div class="article-body">
+            <span class="article-meta">Marketing &amp; Development &middot; 7 Min Read</span>
+            <h3>Preparing Ukrainian &amp; Regional SMEs for European Market Entry</h3>
+            <p>How to validate target segments, build B2B credibility through documented processes, and align marketing spend with delivery capacity.</p>
+            <a href="#" class="btn btn-outline btn-sm" data-article="eu-expansion">Read Article</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reader Modal -->
+  <div class="modal-backdrop" id="articleModal" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <button class="modal-close" id="closeModal" aria-label="Close Article">&times;</button>
+      <span class="eyebrow" id="modalCategory">Category</span>
+      <h2 id="modalTitle" style="font-size:2rem; margin-bottom:20px;">Article Title</h2>
+      <div id="modalBody" style="color:var(--forest-muted);"></div>
+      <div style="margin-top:32px; padding-top:20px; border-top:1px solid var(--border-color); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px;">
+        <span style="font-size:0.9rem; font-weight:500;">Want help applying this framework to your business?</span>
+        <a href="contact.html" class="btn btn-primary btn-sm">Schedule Discovery Call</a>
+      </div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="main-name">NEXORA.</div>
+          <div class="sub-name">CONSULTING</div>
+          <p style="font-size:0.92rem; max-width:320px; margin-bottom:16px;">
+            Clear Strategies. Better Business. Practical management, financial, HR, and growth consulting for SMEs across Ukraine and Europe.
+          </p>
+          <p style="font-size:0.84rem; color:var(--olive);">Online Consultations &amp; Dedicated Advisory</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="approach.html">Our Approach</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Core Practice Areas</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#management">01. Business Management</a></li>
+            <li><a href="services.html#finance">02. Financial Consulting</a></li>
+            <li><a href="services.html#hr-operations">03. HR &amp; Operations</a></li>
+            <li><a href="services.html#marketing">04. Marketing &amp; Development</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <ul class="footer-links">
+            <li>Email: advisory@nexoraconsulting.com</li>
+            <li>Region: Ukraine &amp; European Union</li>
+            <li>Format: Remote Advisory &amp; Retainers</li>
+            <li style="margin-top:16px;"><a href="contact.html" class="btn btn-outline btn-sm" style="border-color:var(--olive); color:var(--ivory);">Schedule Discovery Call</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NEXORA Consulting. All rights reserved.</span>
+        <span>Clear Strategies. Better Business.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

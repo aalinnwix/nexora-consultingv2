@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | NEXORA Consulting</title>
+  <meta name="description" content="Schedule an online Discovery Meeting with NEXORA Consulting. Management, finance, HR, and growth consulting for SMEs.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="index.html" class="brand-logo" aria-label="NEXORA Consulting Home">
+        <span class="main-name">NEXORA.</span>
+        <span class="sub-name">CONSULTING</span>
+      </a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open Navigation">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="approach.html">Our Approach</a></li>
+          <li><a href="insights.html">Insights</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="btn btn-primary btn-sm">Book Consultation</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow">Contact Us</span>
+      <h1>Let’s discuss how to make your business work better.</h1>
+      <p>Book an initial Discovery Meeting or send us a brief overview of your current priorities. We respond within one business day.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid-2" style="gap:48px; align-items:start;">
+      <div>
+        <span class="eyebrow">Direct Inquiries</span>
+        <h2 style="font-size:2.1rem; margin-bottom:18px;">Start with a focused conversation</h2>
+        <p style="color:var(--forest-muted); margin-bottom:28px;">
+          Whether you are organizing internal workflows, tightening financial controls, or planning expansion across Ukraine and Europe, our online advisory model makes getting started straightforward.
+        </p>
+
+        <div class="card" style="margin-bottom:24px;">
+          <h3 style="font-size:1.2rem; margin-bottom:12px;">Advisory Details</h3>
+          <ul class="feature-list">
+            <li><strong>Email:</strong> advisory@nexoraconsulting.com</li>
+            <li><strong>Geography:</strong> Ukraine &amp; European Union</li>
+            <li><strong>Consultation Format:</strong> Online Video Sessions (Zoom / Google Meet)</li>
+            <li><strong>Working Hours:</strong> Monday – Friday, 09:00 – 18:00 (EET / CET)</li>
+          </ul>
+        </div>
+
+        <div class="card" style="background-color:var(--sage);">
+          <h3 style="font-size:1.2rem; margin-bottom:8px;">What happens in a Discovery Meeting?</h3>
+          <p style="font-size:0.92rem; color:var(--forest); margin-bottom:0;">
+            In 45–60 minutes, we review your current business model, pinpoint the top 2–3 operational or financial bottlenecks, and outline how NEXORA can support you.
+          </p>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3 style="font-size:1.6rem; margin-bottom:8px;">Request a Consultation</h3>
+        <p style="font-size:0.92rem; color:var(--forest-muted); margin-bottom:26px;">Complete the form below and an advisor will reach out to confirm a time.</p>
+
+        <form id="consultationForm">
+          <div class="form-group">
+            <label for="fullName">Full Name *</label>
+            <input type="text" id="fullName" class="form-control" placeholder="e.g., Olena Kovalenko" required>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Work Email *</label>
+            <input type="email" id="email" class="form-control" placeholder="name@company.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="company">Company Name &amp; Location</label>
+            <input type="text" id="company" class="form-control" placeholder="e.g., Studio Nova (Kyiv / Warsaw)">
+          </div>
+
+          <div class="form-group">
+            <label for="serviceArea">Primary Area of Interest</label>
+            <select id="serviceArea" class="form-control">
+              <option value="Business Management">01. Business Management</option>
+              <option value="Financial Consulting">02. Financial Consulting</option>
+              <option value="HR & Operations">03. HR &amp; Operations</option>
+              <option value="Marketing & Development">04. Marketing &amp; Development</option>
+              <option value="Comprehensive Business Assessment">Comprehensive Business Assessment</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">How can we help your business? *</label>
+            <textarea id="message" class="form-control" placeholder="Briefly describe your company size, current challenges, or goals..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%;">Submit Request</button>
+          <div class="form-alert" id="formAlert" role="status"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="main-name">NEXORA.</div>
+          <div class="sub-name">CONSULTING</div>
+          <p style="font-size:0.92rem; max-width:320px; margin-bottom:16px;">
+            Clear Strategies. Better Business. Practical management, financial, HR, and growth consulting for SMEs across Ukraine and Europe.
+          </p>
+          <p style="font-size:0.84rem; color:var(--olive);">Online Consultations &amp; Dedicated Advisory</p>
+        </div>
+        <div class="footer-col">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="approach.html">Our Approach</a></li>
+            <li><a href="insights.html">Insights</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Core Practice Areas</h4>
+          <ul class="footer-links">
+            <li><a href="services.html#management">01. Business Management</a></li>
+            <li><a href="services.html#finance">02. Financial Consulting</a></li>
+            <li><a href="services.html#hr-operations">03. HR &amp; Operations</a></li>
+            <li><a href="services.html#marketing">04. Marketing &amp; Development</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Get in Touch</h4>
+          <ul class="footer-links">
+            <li>Email: advisory@nexoraconsulting.com</li>
+            <li>Region: Ukraine &amp; European Union</li>
+            <li>Format: Remote Advisory &amp; Retainers</li>
+            <li style="margin-top:16px;"><a href="contact.html" class="btn btn-outline btn-sm" style="border-color:var(--olive); color:var(--ivory);">Schedule Discovery Call</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 NEXORA Consulting. All rights reserved.</span>
+        <span>Clear Strategies. Better Business.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
